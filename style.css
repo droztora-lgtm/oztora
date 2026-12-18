@@ -217,3 +217,148 @@ a {
         gap: 10px;
     }
 }
+/* Two-column page layout */
+
+.page-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 260px;
+    gap: 56px;
+    align-items: start;
+}
+
+.page-content {
+    min-width: 0;
+}
+
+.page-content > section:first-child > h2 {
+    margin-top: 0;
+}
+
+/* Profile sidebar */
+
+.profile-sidebar {
+    background: var(--light);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 28px 22px;
+    text-align: center;
+}
+
+.sidebar-photo {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 16px;
+}
+
+.sidebar-name {
+    font-size: 19px;
+    font-weight: 500;
+    color: var(--primary);
+    margin-bottom: 6px;
+}
+
+.sidebar-position {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.sidebar-divider {
+    border: 0;
+    border-top: 1px solid var(--border);
+    margin: 24px 0;
+}
+
+.sidebar-heading {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--primary);
+    margin-bottom: 16px;
+}
+
+.sidebar-links {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.sidebar-links a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 8px;
+    border-radius: 5px;
+    font-size: 14px;
+    text-decoration: none;
+    text-align: left;
+    transition: background 0.2s ease;
+}
+
+.sidebar-links a:hover {
+    background: #e9edf2;
+}
+
+.sidebar-links img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.external-arrow {
+    margin-left: auto;
+    color: var(--muted);
+}
+
+/* Publication title links */
+
+.publication-title a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.publication-title a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+/* Active navigation */
+
+.main-nav a {
+    position: relative;
+    padding: 6px 0;
+}
+
+.main-nav a.active {
+    font-weight: 500;
+}
+
+.main-nav a.active::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--primary);
+}
+
+/* Responsive two-column layout */
+
+@media (max-width: 768px) {
+
+    .page-layout {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .profile-sidebar {
+        width: 100%;
+    }
+
+    .sidebar-links {
+        max-width: 300px;
+        margin: 0 auto;
+    }
+}
