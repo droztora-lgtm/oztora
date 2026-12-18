@@ -362,3 +362,14 @@ a {
         margin: 0 auto;
     }
 }
+.site-name {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.site-icon {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
