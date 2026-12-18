@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -31,6 +32,27 @@
             box-shadow: 0 4px 18px rgba(36, 59, 83, 0.08);
         }
 
+        .organisation-header {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 16px;
+            width: 100%;
+            margin-bottom: 12px;
+        }
+
+        .organisation-heading {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .organisation-logo {
+            width: 64px;
+            height: 64px;
+            object-fit: contain;
+            flex-shrink: 0;
+        }
+
         .organisation-label {
             font-size: 13px;
             color: var(--muted);
@@ -44,7 +66,7 @@
             line-height: 1.35;
             font-weight: 500;
             color: var(--primary);
-            margin: 0 0 12px;
+            margin: 0;
         }
 
         .organisation-role {
@@ -91,6 +113,11 @@
             .organisation-name {
                 font-size: 22px;
             }
+
+            .organisation-logo {
+                width: 52px;
+                height: 52px;
+            }
         }
     </style>
 </head>
@@ -132,17 +159,30 @@
 
     <div class="professional-grid">
 
-        <!-- Trakya University -->
+        <!-- 1. Trakya University -->
 
         <article class="professional-card">
 
-            <div class="organisation-label">
-                Academia
-            </div>
+            <div class="organisation-header">
 
-            <h2 class="organisation-name">
-                Trakya University
-            </h2>
+                <div class="organisation-heading">
+
+                    <div class="organisation-label">
+                        Academia
+                    </div>
+
+                    <h2 class="organisation-name">
+                        Trakya University
+                    </h2>
+
+                </div>
+
+                <img class="organisation-logo"
+                     src="logo-trakya.png"
+                     alt="Trakya University logo"
+                     onerror="this.hidden=true">
+
+            </div>
 
             <div class="organisation-role">
                 Professor of Family Medicine
@@ -168,52 +208,30 @@
 
         </article>
 
-        <!-- WONCA Europe -->
+        <!-- 2. EUROPREV -->
 
         <article class="professional-card">
 
-            <div class="organisation-label">
-                International collaboration
+            <div class="organisation-header">
+
+                <div class="organisation-heading">
+
+                    <div class="organisation-label">
+                        Prevention and health promotion
+                    </div>
+
+                    <h2 class="organisation-name">
+                        EUROPREV
+                    </h2>
+
+                </div>
+
+                <img class="organisation-logo"
+                     src="logo-europrev.png"
+                     alt="EUROPREV logo"
+                     onerror="this.hidden=true">
+
             </div>
-
-            <h2 class="organisation-name">
-                WONCA Europe
-            </h2>
-
-            <div class="organisation-role">
-                Executive Board Member
-            </div>
-
-            <div class="organisation-date">
-                October 2024–present
-            </div>
-
-            <p class="organisation-description">
-                WONCA Europe brings together national organisations
-                of general practitioners and family physicians across
-                Europe, supporting the development of family medicine
-                as an academic discipline and clinical specialty.
-            </p>
-
-            <a class="organisation-link"
-               href="https://www.woncaeurope.org/"
-               target="_blank" rel="noopener">
-                Visit WONCA Europe ↗
-            </a>
-
-        </article>
-
-        <!-- EUROPREV -->
-
-        <article class="professional-card">
-
-            <div class="organisation-label">
-                Prevention and health promotion
-            </div>
-
-            <h2 class="organisation-name">
-                EUROPREV
-            </h2>
 
             <div class="organisation-role">
                 Chair
@@ -240,17 +258,129 @@
 
         </article>
 
-        <!-- EJFM -->
+        <!-- 3. TAHEK -->
 
         <article class="professional-card">
 
-            <div class="organisation-label">
-                Academic publishing
+            <div class="organisation-header">
+
+                <div class="organisation-heading">
+
+                    <div class="organisation-label">
+                        Scientific meetings
+                    </div>
+
+                    <h2 class="organisation-name">
+                        Trakya Family Medicine Congress
+                    </h2>
+
+                </div>
+
+                <img class="organisation-logo"
+                     src="logo-tahek.png"
+                     alt="TAHEK logo"
+                     onerror="this.hidden=true">
+
             </div>
 
-            <h2 class="organisation-name">
-                Eurasian Journal of Family Medicine
-            </h2>
+            <div class="organisation-role">
+                Congress development and organisation
+            </div>
+
+            <div class="organisation-date">
+                TAHEK
+            </div>
+
+            <p class="organisation-description">
+                TAHEK is an academic initiative of the Department
+                of Family Medicine at Trakya University.
+                Bringing together family physicians from Türkiye
+                and abroad, the congress provides a platform
+                for scientific exchange, professional development
+                and international collaboration.
+                It is a project particularly close to my heart.
+            </p>
+
+            <a class="organisation-link"
+               href="https://aile.trakya.edu.tr/pages/tahek"
+               target="_blank" rel="noopener">
+                About TAHEK ↗
+            </a>
+
+        </article>
+
+        <!-- 4. WONCA Europe -->
+
+        <article class="professional-card">
+
+            <div class="organisation-header">
+
+                <div class="organisation-heading">
+
+                    <div class="organisation-label">
+                        International collaboration
+                    </div>
+
+                    <h2 class="organisation-name">
+                        WONCA Europe
+                    </h2>
+
+                </div>
+
+                <img class="organisation-logo"
+                     src="logo-wonca.png"
+                     alt="WONCA Europe logo"
+                     onerror="this.hidden=true">
+
+            </div>
+
+            <div class="organisation-role">
+                Executive Board Member
+            </div>
+
+            <div class="organisation-date">
+                October 2024–present
+            </div>
+
+            <p class="organisation-description">
+                WONCA Europe brings together national organisations
+                of general practitioners and family physicians across
+                Europe, supporting the development of family medicine
+                as an academic discipline and clinical specialty.
+            </p>
+
+            <a class="organisation-link"
+               href="https://www.woncaeurope.org/"
+               target="_blank" rel="noopener">
+                Visit WONCA Europe ↗
+            </a>
+
+        </article>
+
+        <!-- 5. EJFM -->
+
+        <article class="professional-card">
+
+            <div class="organisation-header">
+
+                <div class="organisation-heading">
+
+                    <div class="organisation-label">
+                        Academic publishing
+                    </div>
+
+                    <h2 class="organisation-name">
+                        Eurasian Journal of Family Medicine
+                    </h2>
+
+                </div>
+
+                <img class="organisation-logo"
+                     src="logo-ejfm.png"
+                     alt="EJFM logo"
+                     onerror="this.hidden=true">
+
+            </div>
 
             <div class="organisation-role">
                 Managing Editor
@@ -277,17 +407,30 @@
 
         </article>
 
-        <!-- TAHUD -->
+        <!-- 6. TAHUD -->
 
         <article class="professional-card">
 
-            <div class="organisation-label">
-                National professional organisation
-            </div>
+            <div class="organisation-header">
 
-            <h2 class="organisation-name">
-                Turkish Association of Family Physicians
-            </h2>
+                <div class="organisation-heading">
+
+                    <div class="organisation-label">
+                        National professional organisation
+                    </div>
+
+                    <h2 class="organisation-name">
+                        Turkish Association of Family Physicians
+                    </h2>
+
+                </div>
+
+                <img class="organisation-logo"
+                     src="logo-tahud.png"
+                     alt="TAHUD logo"
+                     onerror="this.hidden=true">
+
+            </div>
 
             <div class="organisation-role">
                 Former Honorary Secretary
@@ -309,44 +452,6 @@
                href="https://tahud.org.tr/"
                target="_blank" rel="noopener">
                 Visit TAHUD ↗
-            </a>
-
-        </article>
-
-        <!-- TAHEK -->
-
-        <article class="professional-card">
-
-            <div class="organisation-label">
-                Scientific meetings
-            </div>
-
-            <h2 class="organisation-name">
-                Trakya Family Medicine Congress
-            </h2>
-
-            <div class="organisation-role">
-                Congress development and organisation
-            </div>
-
-            <div class="organisation-date">
-                TAHEK
-            </div>
-
-            <p class="organisation-description">
-                TAHEK is an academic initiative of the Department
-                of Family Medicine at Trakya University.
-                Bringing together family physicians from Türkiye
-                and abroad, the congress provides a platform
-                for scientific exchange, professional development
-                and international collaboration.
-                It is a project particularly close to my heart.
-            </p>
-
-            <a class="organisation-link"
-               href="https://aile.trakya.edu.tr/pages/tahek"
-               target="_blank" rel="noopener">
-                About TAHEK ↗
             </a>
 
         </article>
