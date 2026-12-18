@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional activities and affiliations of Prof. Dr. Serdar Öztora.">
+
+    <title>Professional Activities | Serdar Öztora</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .professional-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 28px;
+        }
+
+        .professional-card {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            padding: 30px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            background: var(--light);
+            transition: box-shadow 0.2s ease;
+        }
+
+        .professional-card:hover {
+            box-shadow: 0 4px 18px rgba(36, 59, 83, 0.08);
+        }
+
+        .organisation-label {
+            font-size: 13px;
+            color: var(--muted);
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .organisation-name {
+            font-size: 25px;
+            line-height: 1.35;
+            font-weight: 500;
+            color: var(--primary);
+            margin: 0 0 12px;
+        }
+
+        .organisation-role {
+            font-size: 16px;
+            font-weight: 500;
+            color: var(--primary);
+            margin-bottom: 5px;
+        }
+
+        .organisation-date {
+            font-size: 14px;
+            color: var(--muted);
+            margin-bottom: 18px;
+        }
+
+        .organisation-description {
+            font-size: 15px;
+            line-height: 1.75;
+            margin-bottom: 24px;
+        }
+
+        .organisation-link {
+            display: inline-block;
+            margin-top: auto;
+            font-size: 14px;
+            text-decoration: none;
+            color: var(--primary);
+        }
+
+        .organisation-link:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .professional-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .professional-card {
+                padding: 24px;
+            }
+
+            .organisation-name {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="site-header">
+
+    <div class="header-inner">
+
+        <a class="site-name" href="index.html">
+            Serdar Öztora
+        </a>
+
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="professional.html" class="active" aria-current="page">
+                Professional
+            </a>
+            <a href="publications.html">Publications</a>
+        </nav>
+
+    </div>
+
+</header>
+
+<main class="container">
+
+    <div class="page-header">
+
+        <h1>Professional Activities</h1>
+
+        <p class="subtitle">
+            Academic institutions, professional organisations and collaborative initiatives
+        </p>
+
+    </div>
+
+    <div class="professional-grid">
+
+        <!-- Trakya University -->
+
+        <article class="professional-card">
+
+            <div class="organisation-label">
+                Academia
+            </div>
+
+            <h2 class="organisation-name">
+                Trakya University
+            </h2>
+
+            <div class="organisation-role">
+                Professor of Family Medicine
+            </div>
+
+            <div class="organisation-date">
+                Faculty member since 2009
+            </div>
+
+            <p class="organisation-description">
+                The Department of Family Medicine at Trakya University
+                Faculty of Medicine in Edirne, Türkiye, is the centre
+                of my academic career, encompassing undergraduate
+                medical education, postgraduate training, research
+                and clinical practice.
+            </p>
+
+            <a class="organisation-link"
+               href="https://aile.trakya.edu.tr/"
+               target="_blank" rel="noopener">
+                Department website ↗
+            </a>
+
+        </article>
+
+        <!-- WONCA Europe -->
+
+        <article class="professional-card">
+
+            <div class="organisation-label">
+                International collaboration
+            </div>
+
+            <h2 class="organisation-name">
+                WONCA Europe
+            </h2>
+
+            <div class="organisation-role">
+                Executive Board Member
+            </div>
+
+            <div class="organisation-date">
+                October 2024–present
+            </div>
+
+            <p class="organisation-description">
+                WONCA Europe brings together national organisations
+                of general practitioners and family physicians across
+                Europe, supporting the development of family medicine
+                as an academic discipline and clinical specialty.
+            </p>
+
+            <a class="organisation-link"
+               href="https://www.woncaeurope.org/"
+               target="_blank" rel="noopener">
+                Visit WONCA Europe ↗
+            </a>
+
+        </article>
+
+        <!-- EUROPREV -->
+
+        <article class="professional-card">
+
+            <div class="organisation-label">
+                Prevention and health promotion
+            </div>
+
+            <h2 class="organisation-name">
+                EUROPREV
+            </h2>
+
+            <div class="organisation-role">
+                Chair
+            </div>
+
+            <div class="organisation-date">
+                March 2026–present
+            </div>
+
+            <p class="organisation-description">
+                The European Network for Prevention and Health
+                Promotion promotes evidence-based preventive care
+                in general practice and family medicine.
+                I joined the network as the representative of Türkiye
+                in 2017 and became a member of its Coordinating
+                Group in 2023.
+            </p>
+
+            <a class="organisation-link"
+               href="https://www.europrev.eu/"
+               target="_blank" rel="noopener">
+                Visit EUROPREV ↗
+            </a>
+
+        </article>
+
+        <!-- EJFM -->
+
+        <article class="professional-card">
+
+            <div class="organisation-label">
+                Academic publishing
+            </div>
+
+            <h2 class="organisation-name">
+                Eurasian Journal of Family Medicine
+            </h2>
+
+            <div class="organisation-role">
+                Managing Editor
+            </div>
+
+            <div class="organisation-date">
+                2012–present
+            </div>
+
+            <p class="organisation-description">
+                EJFM is an international, peer-reviewed,
+                open-access journal dedicated to family medicine
+                and primary care. I have been involved in its
+                development since its establishment in 2012,
+                serving as Managing Editor and a member of
+                the Editorial Board.
+            </p>
+
+            <a class="organisation-link"
+               href="https://ejfm.trakya.edu.tr/"
+               target="_blank" rel="noopener">
+                Visit EJFM ↗
+            </a>
+
+        </article>
+
+        <!-- TAHUD -->
+
+        <article class="professional-card">
+
+            <div class="organisation-label">
+                National professional organisation
+            </div>
+
+            <h2 class="organisation-name">
+                Turkish Association of Family Physicians
+            </h2>
+
+            <div class="organisation-role">
+                Former Honorary Secretary
+            </div>
+
+            <div class="organisation-date">
+                2016–2024
+            </div>
+
+            <p class="organisation-description">
+                TAHUD represents the family medicine specialty
+                in Türkiye. My involvement has included
+                professional representation, academic publishing,
+                continuing medical education and the organisation
+                of national scientific meetings.
+            </p>
+
+            <a class="organisation-link"
+               href="https://tahud.org.tr/"
+               target="_blank" rel="noopener">
+                Visit TAHUD ↗
+            </a>
+
+        </article>
+
+        <!-- TAHEK -->
+
+        <article class="professional-card">
+
+            <div class="organisation-label">
+                Scientific meetings
+            </div>
+
+            <h2 class="organisation-name">
+                Trakya Family Medicine Congress
+            </h2>
+
+            <div class="organisation-role">
+                Congress development and organisation
+            </div>
+
+            <div class="organisation-date">
+                TAHEK
+            </div>
+
+            <p class="organisation-description">
+                TAHEK is an academic initiative of the Department
+                of Family Medicine at Trakya University.
+                Bringing together family physicians from Türkiye
+                and abroad, the congress provides a platform
+                for scientific exchange, professional development
+                and international collaboration.
+                It is a project particularly close to my heart.
+            </p>
+
+            <a class="organisation-link"
+               href="https://aile.trakya.edu.tr/pages/tahek"
+               target="_blank" rel="noopener">
+                About TAHEK ↗
+            </a>
+
+        </article>
+
+    </div>
+
+</main>
+
+<footer class="site-footer">
+    © 2026 Serdar Öztora
+</footer>
+
+</body>
+</html>
