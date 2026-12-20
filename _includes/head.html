@@ -35,10 +35,10 @@
     <link rel="stylesheet" href="/assets/css/style.css">
     <link rel="icon" type="image/png" href="/favicon.png">
 
-    <!-- Page-specific styles and structured data -->
+    <!-- Structured data -->
 
-    {% if page.extra_head %}
-        {% include {{ page.extra_head }} %}
+    {% if page.section == "home" %}
+        {% include structured-data.html %}
     {% endif %}
 
 </head>
