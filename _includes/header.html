@@ -9,7 +9,8 @@
         <nav class="main-nav">
 
             <a href="index.html"
-               {% if page.section == "home" %}class="active" aria-current="page"{% endif %}>
+               class="nav-home{% if page.section == 'home' %} active{% endif %}"
+               {% if page.section == "home" %}aria-current="page"{% endif %}>
                 Home
             </a>
 
