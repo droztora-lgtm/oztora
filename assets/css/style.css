@@ -946,3 +946,78 @@ a {
         height: 110px;
     }
 }
+/* Compact mobile business card */
+
+@media (max-width: 480px) {
+
+    .digital-card {
+        padding: 12px 24px;
+    }
+
+    .card-brand {
+        width: 28px;
+        margin-bottom: 10px;
+    }
+
+    .card-brand img {
+        width: 28px;
+        height: 28px;
+    }
+
+    .card-photo {
+        width: 90px;
+        height: 90px;
+        margin-bottom: 12px;
+    }
+
+    .card-name {
+        font-size: 23px;
+        margin-bottom: 4px;
+    }
+
+    .card-position {
+        font-size: 15px;
+    }
+
+    .card-university {
+        font-size: 13px;
+        margin: 0 0 12px;
+    }
+
+    .card-roles {
+        font-size: 13px;
+        line-height: 1.65;
+        margin-bottom: 16px;
+    }
+
+    .card-save {
+        padding: 10px 12px;
+    }
+
+    .card-actions {
+        margin: 8px 0;
+    }
+
+    .card-share {
+        padding: 9px 12px;
+    }
+
+    .card-qr {
+        margin-top: 14px;
+        padding-top: 12px;
+    }
+
+    .card-qr img {
+        width: 120px;
+        height: 120px;
+        margin-bottom: 2px;
+    }
+
+    .card-qr p {
+        margin-bottom: 4px;
+    }
+
+    .card-website {
+        font-size: 12px;
+    }
+}
