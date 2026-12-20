@@ -712,3 +712,23 @@ a {
         padding: 24px;
     }
 }
+.contact-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.contact-logo {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+    .contact-logo {
+        width: 64px;
+        height: 64px;
+    }
+}
