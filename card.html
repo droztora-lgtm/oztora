@@ -1,0 +1,124 @@
+---
+layout: card
+section: card
+title: "Digital Business Card | Serdar Öztora"
+description: "Digital business card of Prof. Dr. Serdar Öztora."
+permalink: /card/
+---
+
+<main class="digital-card">
+
+    <a href="/" class="card-brand">
+        <img src="/favicon.png" alt="SÖ">
+    </a>
+
+    <img class="card-photo"
+         src="/assets/images/profile.jpg"
+         alt="Prof. Dr. Serdar Öztora">
+
+    <h1 class="card-name">
+        Prof. Dr. Serdar Öztora
+    </h1>
+
+    <p class="card-position">
+        Professor of Family Medicine
+    </p>
+
+    <p class="card-university">
+        <a href="https://www.trakya.edu.tr/"
+           target="_blank" rel="noopener">
+            Trakya University, Türkiye
+        </a>
+    </p>
+
+    <div class="card-roles">
+
+        <div>
+            Chair,
+            <a href="https://www.europrev.eu/"
+               target="_blank" rel="noopener">EUROPREV</a>
+        </div>
+
+        <div>
+            Executive Board Member,
+            <a href="https://www.woncaeurope.org/"
+               target="_blank" rel="noopener">WONCA Europe</a>
+        </div>
+
+        <div>
+            Managing Editor,
+            <a href="https://ejfm.trakya.edu.tr/"
+               target="_blank" rel="noopener">EJFM</a>
+        </div>
+
+    </div>
+
+    <a class="card-save"
+       href="/serdar-oztora.vcf">
+        + Save Contact
+    </a>
+
+    <div class="card-actions">
+
+        <a href="tel:+905052700424">
+            Call
+        </a>
+
+        <a href="mailto:droztora@yahoo.com">
+            Email
+        </a>
+
+        <a href="https://www.linkedin.com/in/prof-dr-serdar-öztora-0b554420"
+           target="_blank" rel="me noopener">
+            LinkedIn
+        </a>
+
+        <a href="/">
+            Website
+        </a>
+
+    </div>
+
+    <button class="card-share"
+            type="button"
+            onclick="shareCard()">
+        Share My Card
+    </button>
+
+    <div class="card-qr">
+
+        <img src="/assets/images/card-qr.png"
+             alt="Digital business card QR code">
+
+        <p>Scan to connect</p>
+
+    </div>
+
+    <a class="card-website" href="/">
+        www.oztora.com
+    </a>
+
+</main>
+
+<script>
+async function shareCard() {
+    const shareData = {
+        title: "Prof. Dr. Serdar Öztora",
+        text: "My digital business card",
+        url: "https://www.oztora.com/card/"
+    };
+
+    try {
+        if (navigator.share) {
+            await navigator.share(shareData);
+        } else {
+            await navigator.clipboard.writeText(shareData.url);
+            alert("Card link copied.");
+        }
+    } catch (error) {
+        if (error.name !== "AbortError") {
+            prompt("Copy my card link:", shareData.url);
+        }
+    }
+}
+</script>
