@@ -713,17 +713,17 @@ a {
     }
 }
 .contact-heading {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 16px;
+    position: relative;
+    padding-right: 96px;
 }
 
 .contact-logo {
+    position: absolute;
+    top: 0;
+    right: 0;
     width: 80px;
     height: 80px;
     object-fit: contain;
-    flex-shrink: 0;
 }
 
 @media (max-width: 768px) {
