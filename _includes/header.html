@@ -1,0 +1,39 @@
+<header class="site-header">
+    <div class="header-inner">
+
+        <a class="site-name" href="index.html">
+            <img src="favicon.png" alt="" class="site-icon">
+            Serdar Öztora
+        </a>
+
+        <nav class="main-nav">
+
+            <a href="index.html"
+               {% if page.section == "home" %}class="active" aria-current="page"{% endif %}>
+                Home
+            </a>
+
+            <a href="about.html"
+               {% if page.section == "about" %}class="active" aria-current="page"{% endif %}>
+                About
+            </a>
+
+            <a href="professional.html"
+               {% if page.section == "professional" %}class="active"{% endif %}>
+                Professional
+            </a>
+
+            <a href="publications.html"
+               {% if page.section == "publications" %}class="active" aria-current="page"{% endif %}>
+                Publications
+            </a>
+
+            <a href="contact.html"
+               {% if page.section == "contact" %}class="active" aria-current="page"{% endif %}>
+                Contact
+            </a>
+
+        </nav>
+
+    </div>
+</header>
