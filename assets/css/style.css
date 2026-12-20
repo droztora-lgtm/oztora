@@ -1021,3 +1021,20 @@ a {
         font-size: 12px;
     }
 }
+/* Mobile card vertical alignment */
+
+@media (max-width: 480px) {
+
+    .digital-card-page {
+        min-height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        box-sizing: border-box;
+    }
+
+    .digital-card {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
