@@ -1,3 +1,6 @@
+---
+section: about
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -53,24 +56,7 @@
 
 <body>
 
-<header class="site-header">
-
-    <div class="header-inner">
-
-        <a class="site-name" href="index.html">
-            <img src="favicon.png" alt="" class="site-icon">
-            Serdar Öztora
-        </a>
-    <nav class="main-nav">
-        <a href="index.html">Home</a>
-        <a href="about.html" class="active" aria-current="page">About</a>
-        <a href="professional.html">Professional</a>
-        <a href="publications.html">Publications</a>
-    </nav>
-
-    </div>
-
-</header>
+{% include header.html %}
 
 <main class="container">
 
@@ -393,9 +379,7 @@
 
 </main>
 
-<footer class="site-footer">
-    © 2026 Serdar Öztora
-</footer>
+{% include footer.html %}
 
 </body>
 </html>
