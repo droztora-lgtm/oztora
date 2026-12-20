@@ -1038,3 +1038,20 @@ a {
         box-sizing: border-box;
     }
 }
+/* Mobile card appearance */
+
+@media (max-width: 480px) {
+
+    .digital-card-page {
+        background: var(--light);
+        padding: 12px;
+    }
+
+    .digital-card {
+        background: #ffffff;
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        box-shadow: 0 8px 32px rgba(36, 59, 83, 0.08);
+        padding: 16px;
+    }
+}
