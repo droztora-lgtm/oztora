@@ -732,3 +732,8 @@ a {
         height: 64px;
     }
 }
+@media (max-width: 768px) {
+    .main-nav .nav-home {
+        display: none;
+    }
+}
