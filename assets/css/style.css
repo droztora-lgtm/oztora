@@ -1055,3 +1055,19 @@ a {
         padding: 16px;
     }
 }
+/* Professional detail pages */
+
+.page-professional .page-content .publication {
+    padding: 10px 0;
+}
+
+.page-professional .page-content .publication-title {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.page-professional .page-content .publication-journal {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-top: 3px;
+}
