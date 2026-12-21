@@ -1074,7 +1074,8 @@ a {
 /* Sticky sidebar on desktop */
 
 @media (min-width: 769px) {
-    .page-layout .sidebar {
+    .page-layout .sidebar,
+    .profile-sidebar {
         position: sticky;
         top: 24px;
         align-self: start;
