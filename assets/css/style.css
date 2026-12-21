@@ -1157,3 +1157,13 @@ a {
         font-size: 12px;
     }
 }
+/* Organisation detail page links */
+
+.organisation-detail-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.organisation-detail-link:hover .organisation-name {
+    text-decoration: underline;
+}
