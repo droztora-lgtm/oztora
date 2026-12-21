@@ -1071,3 +1071,12 @@ a {
     line-height: 1.5;
     margin-top: 3px;
 }
+/* Sticky sidebar on desktop */
+
+@media (min-width: 769px) {
+    .page-layout .sidebar {
+        position: sticky;
+        top: 24px;
+        align-self: start;
+    }
+}
