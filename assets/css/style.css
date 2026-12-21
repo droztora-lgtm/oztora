@@ -1080,3 +1080,80 @@ a {
         align-self: start;
     }
 }
+/* Activity statistics and expandable lists */
+
+.activity-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin: 24px 0;
+}
+
+.activity-stat {
+    padding: 20px 12px;
+    background: var(--light);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.activity-stat-number {
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--primary);
+}
+
+.activity-stat-label {
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--muted);
+    margin-top: 8px;
+}
+
+.activity-details {
+    margin: 20px 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.activity-details summary {
+    padding: 16px 0;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--primary);
+    cursor: pointer;
+}
+
+.activity-details summary:hover {
+    text-decoration: underline;
+}
+
+.activity-details-content {
+    padding-bottom: 16px;
+}
+
+.activity-year {
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--primary);
+    margin: 24px 0 8px;
+}
+
+@media (max-width: 768px) {
+    .activity-stats {
+        gap: 8px;
+    }
+
+    .activity-stat {
+        padding: 16px 6px;
+    }
+
+    .activity-stat-number {
+        font-size: 26px;
+    }
+
+    .activity-stat-label {
+        font-size: 12px;
+    }
+}
