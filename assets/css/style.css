@@ -1168,3 +1168,39 @@ a {
 .organisation-detail-link:hover .organisation-name {
     text-decoration: underline;
 }
+/* Featured interview */
+
+.featured-interview {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.interview-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.interview-image {
+    flex: 0 0 240px;
+    max-width: 40%;
+}
+
+.interview-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+    .featured-interview {
+        flex-direction: column;
+    }
+
+    .interview-image {
+        flex: none;
+        width: 100%;
+        max-width: 100%;
+    }
+}
