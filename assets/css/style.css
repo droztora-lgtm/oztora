@@ -1204,3 +1204,35 @@ a {
         max-width: 100%;
     }
 }
+/* Congress posters */
+
+.congress-posters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: start;
+}
+
+.congress-posters figure {
+    margin: 0;
+}
+
+.congress-posters img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.congress-posters figcaption {
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--muted);
+    margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+    .congress-posters {
+        grid-template-columns: 1fr;
+    }
+}
