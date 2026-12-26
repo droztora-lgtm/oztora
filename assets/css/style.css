@@ -380,7 +380,7 @@ a {
 .home-content {
     max-width: 760px;
     margin: 0 auto;
-    padding: 0 24px 26px;
+    padding: 0 24px 0;
     text-align: center;
 }
 
