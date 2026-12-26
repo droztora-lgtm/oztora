@@ -1220,7 +1220,8 @@ a {
 .congress-posters img {
     display: block;
     width: 100%;
-    height: auto;
+    aspect-ratio: 210 / 297;
+    object-fit: cover;
     border-radius: 4px;
 }
 
