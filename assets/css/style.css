@@ -1524,3 +1524,35 @@ a {
     object-fit: cover;
     border-radius: 0;
 }
+/* Sports photo gallery */
+
+.sports-gallery {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+    max-width: 900px;
+    margin: 28px auto 0;
+}
+
+.sports-gallery .gallery-item img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+}
+
+.sports-gallery figcaption {
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .sports-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .sports-gallery .gallery-item:last-child {
+        max-width: 320px;
+        margin: 0 auto;
+    }
+}
