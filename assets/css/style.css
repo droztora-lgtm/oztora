@@ -1528,10 +1528,10 @@ a {
 
 .sports-gallery {
     display: grid;
-    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 24px;
     align-items: start;
-    max-width: 900px;
+    max-width: 600px;
     margin: 28px auto 0;
 }
 
@@ -1551,8 +1551,9 @@ a {
         grid-template-columns: 1fr;
     }
 
-    .sports-gallery .gallery-item:last-child {
-        max-width: 320px;
+    .sports-gallery .gallery-item {
+        width: 100%;
+        max-width: 288px;
         margin: 0 auto;
     }
 }
